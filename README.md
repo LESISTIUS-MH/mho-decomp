@@ -1,5 +1,8 @@
 # mho-decomp
 
+[![Discord](https://img.shields.io/badge/Discord-Monster%20Hunter%20Decompilers-5865F2?logo=discord&logoColor=white)](https://discord.gg/cnmgaar4v)
+[![ByteMatch](https://img.shields.io/badge/ByteMatch-Progress-10b981)](https://bytematch.dev/LESISTIUS-MH/mho-decomp)
+
 An open-source, clean-room **matching C++ decompilation** project targeting **`CryGame.dll`** from **Monster Hunter Online** (PC x86, Tencent CryEngine 3, MSVC 2013).
 
 > **Legal / Clean-Room Policy:** This repository contains **zero** copyrighted Tencent/Capcom assets, `.exe`/`.dll` binaries, or archives. Contributors must supply their own local `CryGame.dll`.

@@ -1,0 +1,60 @@
+{
+  "version": "mho_final",
+  "game": "Monster Hunter Online (PC x86, CryGame.dll)",
+  "arch": "x86",
+  "compiler": "MSVC 2013 (Linker 12.0)",
+  "image_base": "0x10000000",
+  "pe_size": 35210504,
+  "pe_sha256": "fa19e21e5b679fafcde3d14857b2c91c0b9fdee87b39d36761ac368b7cfecdd7",
+  "sections": {
+    ".text": {
+      "vaddr": "0x10001000",
+      "file_offset": "0x00000400",
+      "size": "0x01CB7600"
+    },
+    ".rdata": {
+      "vaddr": "0x11CB9000",
+      "file_offset": "0x01CB7A00",
+      "size": "0x0013D400"
+    },
+    ".data": {
+      "vaddr": "0x11DF7000",
+      "file_offset": "0x01DF4E00",
+      "size": "0x00229000"
+    }
+  },
+  "progress_categories": [
+    { "id": "game", "name": "CryGame (MHO)" },
+    { "id": "crt", "name": "MSVC CRT" }
+  ],
+  "units": [
+    {
+      "name": "game/fn_10011250",
+      "category": "game",
+      "src": "src/game/fn_10011250.cpp",
+      "text_start": "0x10011250",
+      "text_end": "0x10011290"
+    },
+    {
+      "name": "game/fn_10011290",
+      "category": "game",
+      "src": "src/game/fn_10011290.cpp",
+      "text_start": "0x10011290",
+      "text_end": "0x10011330"
+    },
+    {
+      "name": "game/fn_10011330",
+      "category": "game",
+      "src": "src/game/fn_10011330.cpp",
+      "text_start": "0x10011330",
+      "text_end": "0x100113B0"
+    },
+    {
+      "name": "game/fn_100113B0",
+      "category": "game",
+      "src": "src/game/fn_100113B0.cpp",
+      "text_start": "0x100113B0",
+      "text_end": "0x100113D0"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# MHO CryGame.dll (x86, MSVC 2013) — Verified Starter Symbol Table
+# Verified against CryGame.dll SHA-256 fa19e21e5b679fafcde3d14857b2c91c0b9fdee87b39d36761ac368b7cfecdd7
+
+fn_10011250 = .text:0x10011250; // type:function size:0x40
+fn_10011290 = .text:0x10011290; // type:function size:0xA0
+fn_10011330 = .text:0x10011330; // type:function size:0x80
+fn_100113B0 = .text:0x100113B0; // type:function size:0x20

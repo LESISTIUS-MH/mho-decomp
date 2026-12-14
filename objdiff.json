@@ -1,0 +1,58 @@
+{
+  "$schema": "https://raw.githubusercontent.com/encounter/objdiff/main/config.schema.json",
+  "min_version": "2.0.0",
+  "build_target": false,
+  "build_base": false,
+  "progress_categories": [
+    {
+      "id": "game",
+      "name": "CryGame (MHO)"
+    },
+    {
+      "id": "crt",
+      "name": "MSVC CRT"
+    }
+  ],
+  "units": [
+    {
+      "name": "game/fn_10011250",
+      "target_path": "build/mho_final/target/game/fn_10011250.obj",
+      "metadata": {
+        "progress_categories": [
+          "game"
+        ],
+        "source_path": "src/game/fn_10011250.cpp"
+      }
+    },
+    {
+      "name": "game/fn_10011290",
+      "target_path": "build/mho_final/target/game/fn_10011290.obj",
+      "metadata": {
+        "progress_categories": [
+          "game"
+        ],
+        "source_path": "src/game/fn_10011290.cpp"
+      }
+    },
+    {
+      "name": "game/fn_10011330",
+      "target_path": "build/mho_final/target/game/fn_10011330.obj",
+      "metadata": {
+        "progress_categories": [
+          "game"
+        ],
+        "source_path": "src/game/fn_10011330.cpp"
+      }
+    },
+    {
+      "name": "game/fn_100113B0",
+      "target_path": "build/mho_final/target/game/fn_100113B0.obj",
+      "metadata": {
+        "progress_categories": [
+          "game"
+        ],
+        "source_path": "src/game/fn_100113B0.cpp"
+      }
+    }
+  ]
+}
